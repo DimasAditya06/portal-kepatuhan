@@ -1,0 +1,8 @@
+# Dirotasi 27 Des 2026 oleh Dimas Aditya Bagus Kurniawan: token WhatsApp (bawaan di kode) dicabut dan diganti
+a7cf5c7fced228bbf6b0cbda691e126042655ed8:config/services.php:generic-api-key:34
+
+# Dirotasi 27 Des 2026 oleh Dimas Aditya Bagus Kurniawan: MAIL_PASSWORD staging dicabut dan diganti
+41b69fe6dbeddbb4617321fb58641943cb37b9f2:.env.staging:generic-api-key:28
+
+# Dirotasi 27 Des 2026 oleh Dimas Aditya Bagus Kurniawan: WA_GATEWAY_TOKEN staging dicabut dan diganti
+41b69fe6dbeddbb4617321fb58641943cb37b9f2:.env.staging:generic-api-key:31 
