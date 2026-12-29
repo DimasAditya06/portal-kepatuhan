@@ -1,0 +1,21 @@
+rules:
+  - id: sqli-db-select-interpolasi
+    languages: [php]
+    severity: ERROR
+    message: >-
+      Query SQL dirangkai dengan variabel di dalam string (rawan SQL injection).
+      Pakai placeholder ? dan kirim nilainya lewat argumen bindings.
+    pattern-regex: '(?s)DB::(select|statement|insert|update|delete|unprepared)\(\s*"[^"]*\$'
+
+  - id: xss-blade-tanpa-escape
+    languages: [generic]
+    severity: ERROR
+    message: >-
+      Output Blade {!! !!} tidak di-escape (rawan XSS). Bungkus data dengan e()
+      atau pakai {{ }}.
+    paths:
+      include:
+        - "*.blade.php"
+    patterns:
+      - pattern: "{!! ... !!}"
+      - pattern-not: "{!! ...e(...)... !!}"
